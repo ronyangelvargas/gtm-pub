@@ -9,10 +9,10 @@ Playbooks, methods and brand assets on cloud, data and AI, and application moder
 | Folder | What goes there | Available now |
 |---|---|---|
 | [`aws/`](aws/) | Playbooks and methods for AWS | [Contact Center Modernization with AI: Avaya to Amazon Connect Customer](aws/contact-center-modernization/) |
-| [`azure/`](azure/) | Playbooks and methods for Microsoft Azure | |
+| [`azure/`](azure/) | Playbooks and methods for Microsoft Azure | [Legacy App Modernization Discovery Kit (WMS case)](azure/legacy-app-modernization-discovery-kit/) |
 | [`gcp/`](gcp/) | Playbooks and methods for Google Cloud | |
 | [`data-ai/`](data-ai/) | Data platforms, analytics and AI agents | |
-| [`apps-modernization/`](apps-modernization/) | Application modernization across clouds | [Contact center modernization](aws/contact-center-modernization/) |
+| [`apps-modernization/`](apps-modernization/) | Application modernization across clouds | [Contact center modernization](aws/contact-center-modernization/), [WMS discovery kit](azure/legacy-app-modernization-discovery-kit/) |
 | [`pre-sales/`](pre-sales/) | Public pre-sales methods: discovery, assessments, proposals | |
 | [`brand/`](brand/) | Images and carousels from published LinkedIn posts | [Dec 7, 2026 post](brand/linkedin/first-automate-the-business-drivers/) |
 | [`templates/`](templates/) | Reusable templates | [Driver contract](templates/driver-contract.md) |
