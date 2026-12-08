@@ -1,4 +1,4 @@
-# GTM: go-to-market assets by Rony Vargas Miranda
+# GTM: go-to-market assets by Rony Vargas Miranda (public)
 
 Playbooks, methods and brand assets on cloud, data and AI, and application modernization. Everything here is published material: it contains no client data, prices or confidential information.
 
