@@ -14,7 +14,7 @@ Playbooks, methods and brand assets on cloud, data and AI, and application moder
 | [`data-ai/`](data-ai/) | Data platforms, analytics and AI agents | [KPI Contract Template](data-ai/kpi-contract-template/) |
 | [`apps-modernization/`](apps-modernization/) | Application modernization across clouds | [Contact center modernization](aws/contact-center-modernization/), [WMS discovery kit](azure/legacy-app-modernization-discovery-kit/) |
 | [`pre-sales/`](pre-sales/) | Public pre-sales methods: discovery, assessments, proposals | |
-| [`brand/`](brand/) | Images and carousels from published LinkedIn posts | [Dec 7, 2026 post](brand/linkedin/first-automate-the-business-drivers/) |
+| [`brand/`](brand/) | Images and carousels from published LinkedIn posts | [All published posts](brand/) |
 | [`templates/`](templates/) | Reusable templates | [Driver contract](templates/driver-contract.md) |
 
 ## Featured: Contact Center Modernization with AI
