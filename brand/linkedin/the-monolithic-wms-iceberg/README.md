@@ -51,7 +51,6 @@ Which of the 7 risks hit you hardest? Reply with its number, 01 to 07.
 Versión en español del carrusel: sección Destacado de mi perfil.
 
 Real projects. Real lessons. More to come.
-
 #Azure #AppModernization #GitHubCopilot #PreSales #SolutionsArchitecture
 
 ## First comment

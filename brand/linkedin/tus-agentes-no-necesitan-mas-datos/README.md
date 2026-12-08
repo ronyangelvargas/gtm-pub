@@ -4,7 +4,7 @@
 |---|---|
 | Publicado | 1 de diciembre de 2026 |
 | Plataforma | LinkedIn |
-| Idioma | Español (post y carrusel). Versión en inglés del carrusel en la sección Destacado del perfil |
+| Idioma | Español (post y carrusel). Versión en inglés del carrusel enlazada en el primer comentario y en la sección Destacado del perfil |
 | Formato | Carrusel de documento, 11 páginas, 1080 x 1350 px, PDF |
 | Tema | Cada KPI como un contrato que los agentes pueden leer: un data warehouse de 2018 y cómo lo resolvería hoy con Microsoft Fabric |
 | Caso | Data warehouse de facturación de un operador logístico 3PL (2018): el cierre de facturación pasó de 15 días a 2 |
@@ -22,19 +22,24 @@ El caso real, sus tres cuellos de botella, la arquitectura con Microsoft Fabric 
 
 ## Post
 
-Tus agentes no necesitan más datos. Necesitan entender tu negocio. Lo aprendí con el data warehouse que construí en 2018.
+Tus agentes no necesitan más datos. Necesitan entender tu negocio.
 
-Lo construí para la facturación de un operador logístico 3PL. Funcionó: el cierre de facturación pasó de 15 días a 2. Eso significó más liquidez y un forecast confiable del mes y del trimestre.
+En 2018 construí el data warehouse de facturación de un operador logístico 3PL: el cierre de facturación pasó de 15 días a 2. Más liquidez y un forecast confiable del mes y del trimestre.
 
-Pero no escalaba. Tenía tres cuellos de botella que cualquier equipo de datos reconoce: cada cambio dependía del desarrollador, corregir una falla podía tomar hasta 24 horas y un cliente nuevo tomaba hasta una semana, aun con la solución parametrizada.
+Funcionó. Pero no escalaba. Tenía tres cuellos de botella que cualquier equipo de datos reconoce:
+- Cada cambio dependía del desarrollador.
+- Corregir una falla podía tomar hasta 24 horas.
+- Un cliente nuevo tomaba hasta una semana, aun con la solución parametrizada.
 
-En el carrusel: el caso real, la arquitectura con Microsoft Fabric para resolverlo hoy, cómo lo evalúo con el marco de Microsoft Frontier Company y una plantilla para empezar.
+En el carrusel: el caso real, cómo lo rediseñaría hoy con Microsoft Fabric, cómo lo evalúo con el marco de Microsoft Frontier Company y una plantilla para empezar.
+
+Tu primer paso en 90 días: escribe tus 10 KPI críticos como contratos, con definición, nivel de detalle, dueño y versión.
 
 La lección no cambió en 8 años: el valor está en las definiciones del negocio. Lo que cambió es quién las usa.
 
 ¿Cuál de los tres cuellos de botella te cuesta más hoy?
 
-English version of the carousel and the template: Featured section of my profile.
+English version: link in the first comment.
 
 Real projects. Real lessons. More to come.
 

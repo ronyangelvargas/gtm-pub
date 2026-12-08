@@ -30,7 +30,6 @@ There was a catch: the passwords couldn't be moved out of Entrust. That is where
 And in banking there's an extra layer: most banks run a third-party digital banking solution for their mobile app and web banking. The identity platform changes, but the vendor's apps still have to work on day one.
 
 The migration blueprint I'd use today for any company on Entrust, Okta or another CIAM:
-
 1. Assess first: every app, sign-in flow, custom attribute and MFA method, including the digital banking vendor's mobile and web channels.
 2. Bring the vendor in from day one: confirm OpenID Connect support and the token claims its apps expect.
 3. Design for two scenarios: new customers onboard straight into External ID, and existing customers move over by signing in.
