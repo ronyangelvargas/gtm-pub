@@ -2,9 +2,20 @@
 
 | Field | Value |
 |---|---|
-| Published | December 7, 2026, on LinkedIn |
-| Format | Single image, 1080 x 1350 |
-| Series | Part 1 of 2. [Part 2: the contact center playbook](../../../aws/contact-center-modernization/) |
+| Published | December 7, 2026 |
+| Platform | LinkedIn |
+| Language | English |
+| Format | Single image, 1080 x 1350 px, PNG |
+| Series | Part 1 of 2. Part 2, on December 10, is the [contact center playbook](../../../aws/contact-center-modernization/) |
+| Topic | Business drivers as versioned contracts that AI agents read before they make trade-offs |
+| Audience | Architects, pre-sales consultants and sponsors who decide on or sell AI-assisted modernization |
+| Hashtags | #AgenticAI #AppModernization #SolutionsArchitecture #EnterpriseArchitecture |
+| Builds on | The Dec 1, 2026 post: every KPI should be a contract agents can read |
+| Related template | [Driver contract](../../../templates/driver-contract.md) |
+
+## The image
+
+Four roles (Architect validates, Product Owner prioritizes, Stakeholders sign off, Key Users confirm rules) feed five driver contracts, each owned, approved and versioned. An orchestrator agent reads them and hands the same version to four agents: assess, strategy, architecture, and scope and effort. The loop "agents propose, people approve" returns to the roles. A bridge card announces part 2.
 
 ![First, automate the business drivers](image.png)
 

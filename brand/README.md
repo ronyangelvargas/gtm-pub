@@ -1,9 +1,9 @@
 # Brand
 
-Posts already published on LinkedIn: the visual, the post text and the first comment, one folder per post named after its date and title. All rights reserved: share them unchanged with credit, but do not modify them.
+Posts already published on LinkedIn, one folder per post, named after its title. Each folder's README has everything about the post: date, format, series, audience, hashtags, the visual, the full text and the first comment. All rights reserved: share the visuals unchanged with credit, but do not modify them.
 
-| Date | Post | Format |
+| Published | Post | Format |
 |---|---|---|
-| 2026-12-07 | [First, automate the business drivers. Then the code.](linkedin/2026-12-07-first-automate-the-business-drivers/post.md) | Single image |
+| Dec 7, 2026 | [First, automate the business drivers. Then the code.](linkedin/first-automate-the-business-drivers/) | Single image |
 
 A post is added here after it is live on LinkedIn.
