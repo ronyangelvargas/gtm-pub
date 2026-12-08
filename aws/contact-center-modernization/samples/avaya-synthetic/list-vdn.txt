@@ -1,0 +1,5 @@
+                         VECTOR DIRECTORY NUMBERS
+Name                Ext    Ovrd  COR  TN  Vec Num  Meas
+Billing-Main        5100   n     1    1   10       both
+Collections-Main    5200   n     1    1   20       both
+Promo-Spring-2019   5300   n     1    1   30       none

@@ -1,0 +1,11 @@
+Number: 20   Name: Collections-Priority
+01 adjunct routing link 1
+                [AES asks the CRM for the balance]
+02 wait-time 4 secs hearing ringback
+03 goto step 5 if digits = 1
+                [1 = overdue balance]
+04 queue-to skill 21 pri m
+05 queue-to skill 22 pri t
+                [senior collections, top priority]
+06 wait-time 20 secs hearing music
+07 route-to number 5999 with cov n if unconditionally

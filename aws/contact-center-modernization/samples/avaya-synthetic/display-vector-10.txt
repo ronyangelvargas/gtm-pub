@@ -1,0 +1,14 @@
+Number: 10   Name: Billing-Menu
+01 goto step 10 if time-of-day is all 18:00 to all 08:00
+02 announcement 3001
+                [Welcome to customer service]
+03 collect 1 digits after announcement 3002 for none
+                [1 billing, 2 payments]
+04 goto step 7 if digits = 2
+05 queue-to skill 11 pri m
+06 goto step 8 if unconditionally
+07 queue-to skill 12 pri h
+08 wait-time 30 secs hearing music
+09 goto step 8 if unconditionally
+10 disconnect after announcement 3009
+                [We are closed, call 8am to 6pm]

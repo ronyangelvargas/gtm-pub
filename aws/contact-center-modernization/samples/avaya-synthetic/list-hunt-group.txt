@@ -1,0 +1,6 @@
+                              HUNT GROUPS
+Grp  Grp Name             Grp Ext  ACD/MEAS  Vec  Q?  Members
+11   Billing              3011     y/both    y    y   8
+12   Payments             3012     y/both    y    y   5
+21   Collections          3021     y/both    y    y   6
+22   Collections-Senior   3022     y/both    y    y   2
