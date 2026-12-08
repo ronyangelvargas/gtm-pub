@@ -11,7 +11,6 @@
 | Audiencia | Líderes de datos, arquitectos y equipos de BI que preparan sus datos para agentes |
 | Hashtags | #MicrosoftFabric #DataAndAI #AgentesDeIA |
 | Plantilla relacionada | [Contrato de KPI y autoevaluación](../../../data-ai/kpi-contract-template/) |
-| Resultados | 123 impresiones · 66 miembros alcanzados · 2.4% de interacción · 1 comentario |
 
 ## El carrusel
 

@@ -10,7 +10,6 @@
 | Topic | Why AI adoption is a data problem, and six pillars of AI-ready data mapped to Microsoft Fabric and Microsoft Purview |
 | Audience | CIOs, data leaders and architects planning AI adoption |
 | Hashtags | #AIAdoption #DataGovernance #DataSecurity #MicrosoftFabric #MicrosoftPurview |
-| Results | 175 impressions · 86 members reached · 0.6% engagement · 1 comment |
 
 ## The carousel
 

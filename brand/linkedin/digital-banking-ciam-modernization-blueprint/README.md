@@ -11,7 +11,6 @@
 | Case | A bank's digital wallet, moved from Entrust to Microsoft Entra External ID |
 | Audience | Banks and digital businesses on Entrust, Okta or another CIAM that need to grow |
 | Hashtags | #MicrosoftEntra #CIAM #CloudArchitecture #DigitalBanking |
-| Results | 241 impressions · 110 members reached · 8.7% engagement · 16 comments · 1 save |
 
 ## The carousel
 

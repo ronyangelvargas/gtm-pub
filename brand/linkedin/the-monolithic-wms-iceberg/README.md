@@ -11,7 +11,6 @@
 | Audience | Pre-sales teams, architects and IT leaders modernizing custom or in-house legacy apps |
 | Hashtags | #Azure #AppModernization #GitHubCopilot #PreSales #SolutionsArchitecture |
 | Related kit | [Legacy App Modernization Discovery Kit (WMS case)](../../../azure/legacy-app-modernization-discovery-kit/) |
-| Results (about 1 day after publishing) | 90 impressions · 52 members reached · 4.4% engagement · 4 comments |
 
 ## The carousel
 

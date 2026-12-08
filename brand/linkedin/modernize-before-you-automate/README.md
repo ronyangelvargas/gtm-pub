@@ -11,7 +11,6 @@
 | News behind it | Azure Catalyst and GitHub Copilot modernization at Microsoft Ignite 2026 |
 | Audience | IT leaders, architects and modernization teams with legacy systems the business still runs on |
 | Hashtags | #Azure #AppModernization #GitHubCopilot #CloudArchitecture #AzureCatalyst |
-| Results | 208 impressions · 100 members reached · 6.3% engagement · 5 comments · 2 saves · 3 profile views |
 
 ## The carousel
 

@@ -10,7 +10,6 @@
 | Tema | Un AI gateway (Azure API Management) entre los agentes y sus herramientas: identidad por agente, límites, Content Safety y telemetría |
 | Audiencia | Arquitectos y líderes de TI que llevan agentes de IA a producción |
 | Hashtags | #AzureAPIManagement #MicrosoftFoundry #ArquitecturaCloud #MicrosoftFrontierCompany |
-| Resultados | 206 impresiones · 104 miembros alcanzados · 1.5% de interacción · 1 comentario |
 
 ## El carrusel
 
