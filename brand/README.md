@@ -1,9 +1,9 @@
 # Brand
 
-Images and carousels from published LinkedIn posts. All rights reserved: share them unchanged with credit, but do not modify them.
+Posts already published on LinkedIn: the visual, the post text and the first comment, one folder per post named after its date and title. All rights reserved: share them unchanged with credit, but do not modify them.
 
-| Date | Post | Asset |
+| Date | Post | Format |
 |---|---|---|
-| 2026-12-07 | First, automate the business drivers. Then the code. | [Image](linkedin/2026-12-07-first-automate-the-business-drivers.png) |
+| 2026-12-07 | [First, automate the business drivers. Then the code.](linkedin/2026-12-07-first-automate-the-business-drivers/post.md) | Single image |
 
-Assets are added here after the post is live on LinkedIn.
+A post is added here after it is live on LinkedIn.
