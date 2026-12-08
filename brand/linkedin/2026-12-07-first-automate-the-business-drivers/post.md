@@ -54,4 +54,10 @@ How I write each driver contract, so an agent can read it and a person can appro
 
 If a driver has no owner or no approval, the agents don't use it yet.
 
-A ready-to-fill version is in [`templates/driver-contract.md`](../../../templates/driver-contract.md).
+Last week's carousel on KPIs as contracts, in English, is in the Featured section of my profile: https://www.linkedin.com/in/ronyangelvargas/details/featured/
+
+Part 2 on Thursday: the Avaya to Amazon Connect Customer playbook.
+
+---
+
+A ready-to-fill driver contract is in [`templates/driver-contract.md`](../../../templates/driver-contract.md).
