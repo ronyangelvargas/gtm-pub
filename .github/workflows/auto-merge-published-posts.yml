@@ -1,6 +1,8 @@
 name: Auto-merge published posts
+# pull_request_target runs the workflow from main, so a PR cannot change its own rules.
+# Safe here: the job never checks out or runs code from the PR, it only reads its file list.
 on:
-  pull_request:
+  pull_request_target:
     types: [opened, synchronize, reopened]
 permissions:
   contents: write
