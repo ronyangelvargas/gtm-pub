@@ -1,0 +1,27 @@
+name: Auto-merge published posts
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  merge:
+    if: >
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'publish/') &&
+      github.event.pull_request.user.login == 'ronyangelvargas'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Only added or edited files under brand/linkedin/
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          bad=$(gh api "repos/${{ github.repository }}/pulls/$PR/files?per_page=100" \
+            --jq '.[] | select((.filename | startswith("brand/linkedin/") | not) or .status == "removed") | .filename')
+          if [ -n "$bad" ]; then echo "Not auto-merging, these files are out of scope:"; echo "$bad"; exit 1; fi
+      - name: Merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr merge ${{ github.event.pull_request.number }} --repo ${{ github.repository }} --squash --delete-branch
