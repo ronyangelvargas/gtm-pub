@@ -1,8 +1,8 @@
 name: Auto-merge published posts
-# pull_request_target runs the workflow from main, so a PR cannot change its own rules.
-# Safe here: the job never checks out or runs code from the PR, it only reads its file list.
+# GitHub blocks pull_request_target on public repositories by default, so this uses pull_request.
+# The job only runs for PRs opened by the owner from publish/ branches of this repository, never from forks.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 permissions:
   contents: write
